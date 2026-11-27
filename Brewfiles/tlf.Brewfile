@@ -54,5 +54,4 @@ cask "chatgpt"
 cask "claude-code"
 
 cask "grandperspective"
-cask "zen"
 
